@@ -5,8 +5,10 @@ iex> matrix = Webern.matrix(row)
 iex> Webern.to_lily(matrix, "matrix")
 ```
 
-[row.ly](https://github.com/mikowitz/webern/tree/master/examples.row.ly)
+[row.ly](https://github.com/mikowitz/webern/blob/master/examples/row.ly)
 
-[row.pdf]()
-[matrix.ly]()
-[matrix.pdf]()
+[row.pdf](https://github.com/mikowitz/webern/blob/master/examples/row.pdf)
+
+[matrix.ly](https://github.com/mikowitz/webern/blob/master/examples/matrix.ly)
+
+[matrix.pdf](https://github.com/mikowitz/webern/blob/master/examples/matrix.pdf)
